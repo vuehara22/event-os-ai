@@ -2,7 +2,9 @@
 
 **Beautiful events. Brilliantly managed.**
 
-An interactive operating workspace for luxury event rentals and wedding production. Follow a consultation through quotation, inventory reservation, assignment, delivery, inspection, cost analysis and approval. Maison Fleur and Casa Lino are fictional organizations. The current demo needs no credentials, database or provider keys. GitHub and Vercel production URLs are pending verified account access.
+An interactive operating workspace for luxury event rentals and wedding production. Follow a consultation through quotation, inventory reservation, assignment, delivery, inspection, cost analysis and approval. Maison Fleur and Casa Lino are fictional organizations. The current demo needs no credentials, database or provider keys.
+
+[Live demo](https://event-os-ai-luxury.vercel.app/demo/dashboard) · [Public repository](https://github.com/vuehara22/event-os-ai)
 
 ![EventOS AI landing](docs/screenshots/landing-1440.png)
 ![Maison Fleur executive workspace](docs/screenshots/dashboard-1440.png)
